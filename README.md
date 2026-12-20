@@ -20,13 +20,25 @@ A business can't treat all customers the same way. This project finds natural gr
 
 ## Results
 
-The model found **5 customer segments** based on income and spending score. Typical segments for this kind of data are:
+## Results
 
-- High income, high spending
-- High income, low spending
-- Average income, average spending
-- Low income, high spending
-- Low income, low spending
+The elbow graph shows the biggest drop in WCSS up to **5 clusters**, after which the curve flattens, so K = 5 was chosen.
+
+![Elbow graph](elbow_plot.png)
+
+K-Means grouped the 200 customers into 5 segments based on annual income and spending score:
+
+| Cluster color | Income | Spending | Segment |
+|---|---|---|---|
+| Red | High | High | Premium customers: high earners who spend a lot |
+| Yellow | High | Low | High earners who spend little, a target for better offers |
+| Green | Average | Average | The largest group, with moderate income and spending |
+| Blue | Low | High | Lower-income customers who spend a lot |
+| Violet | Low | Low | Budget-conscious customers who spend little |
+
+![Customer groups](customer_groups.png)
+
+**Business use:** each segment can get a different strategy, for example loyalty rewards for the red group and targeted promotions to win over the yellow group.
 
 ## Tools
 
